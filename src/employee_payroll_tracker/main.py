@@ -1,6 +1,8 @@
 from employee import Employee
 from payroll import Payroll
 
+import utils.transport
+import utils.session
 salaries = list(range(4000000, 350000, -350000))
 taxes = list(range(40000, 3500, -3500))
 bonusies = list(range(60000, 5500, -5500))
