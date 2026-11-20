@@ -1,6 +1,8 @@
 from .employee import FullTimeEmployee, ContractEmployee, Intern
 from .payroll import Payroll
 
+import utils.transport
+import utils.session
 # The number the user types -> the class that gets created.
 EMPLOYEE_TYPES = {
     "1": FullTimeEmployee,
